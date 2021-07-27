@@ -1,0 +1,1 @@
+This is a game made by a high-schooler without any purpose whatsoever
